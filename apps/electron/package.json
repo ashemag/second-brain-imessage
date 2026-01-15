@@ -1,0 +1,38 @@
+{
+    "name": "@second-brain/electron",
+    "version": "1.0.0",
+    "private": true,
+    "description": "macOS Electron app to sync iMessages to Supabase",
+    "license": "MIT",
+    "main": "dist/main.js",
+    "scripts": {
+        "dev": "npm run build && electron .",
+        "build": "tsc",
+        "start": "electron .",
+        "package": "electron-builder",
+        "typecheck": "tsc --noEmit",
+        "clean": "rm -rf dist node_modules"
+    },
+    "dependencies": {
+        "@supabase/supabase-js": "^2.39.3",
+        "better-sqlite3": "^12.6.0",
+        "dotenv": "^16.4.1",
+        "openai": "^4.28.0"
+    },
+    "devDependencies": {
+        "@types/better-sqlite3": "^7.6.8",
+        "@types/node": "^20.11.16",
+        "electron": "^28.2.1",
+        "electron-builder": "^24.9.1",
+        "typescript": "^5.3.3"
+    },
+    "build": {
+        "appId": "com.secondbrain.imessage",
+        "productName": "iMessage Sync",
+        "mac": {
+            "category": "public.app-category.utilities",
+            "entitlements": "entitlements.plist",
+            "entitlementsInherit": "entitlements.plist"
+        }
+    }
+}

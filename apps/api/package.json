@@ -1,0 +1,33 @@
+{
+  "name": "@second-brain/api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Next.js API for Slack agent and semantic search",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .next node_modules"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@slack/bolt": "^3.17.1",
+    "@slack/web-api": "^7.0.2",
+    "@supabase/supabase-js": "^2.39.3",
+    "next": "^14.1.0",
+    "openai": "^4.28.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.16",
+    "@types/react": "^18.2.52",
+    "dotenv": "^16.4.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.2"
+  }
+}
